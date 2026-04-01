@@ -1,0 +1,16 @@
+# DES Implementation Requirements
+# This implementation has no external dependencies beyond Python standard library
+
+# Python version requirement
+python>=3.8
+
+# No external packages needed - pure Python implementation
+
+# Optional for testing (if you want to run tests)
+# pytest>=7.0.0  # Optional: for running tests with pytest instead of unittest
+
+# Optional for performance comparison
+# cryptography>=41.0.0  # Optional: for comparing with production-grade implementation
+
+# Note: This is a pure Python educational implementation.
+# For production use, use established libraries like 'cryptography'
